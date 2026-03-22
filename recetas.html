@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Recetas - FitRecipes</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+<div class="container">
+
+<a class="navbar-brand fw-bold text-warning" href="index.html">FitRecipes</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html#inicio">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="recetas.html">Recetas</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="plan.html">Planificador</a>
+</li>
+
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+<section class="bg-dark text-white text-center p-5">
+<h1 class="display-5 fw-bold">Recetas fitness</h1>
+<p>Encuentra recetas según tus necesidades</p>
+</section>
+
+
+<section class="container buscador-section">
+
+<div class="card shadow p-4">
+
+<h5 class="mb-3">
+<i class="bi bi-search text-warning"></i> Encuentra tu receta
+</h5>
+
+<div class="row g-3">
+
+<div class="col-md-6">
+<input type="text" id="buscador" class="form-control" placeholder="Buscar receta...">
+</div>
+
+<div class="col-md-6">
+<select id="filtro" class="form-select">
+<option value="all">Todas</option>
+<option value="alta">Alta proteína (+30g)</option>
+<option value="media">Media proteína (20-30g)</option>
+</select>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="container recetas-section">
+
+<div class="row g-4" id="listaRecetas">
+
+<div class="col-md-4 receta" data-nombre="pollo" data-proteina="alta">
+<div class="card shadow">
+<img src="images/pollo.jpg" alt="Plato de pollo con arroz y verduras alto en proteínas" class="card-img-top">
+<div class="card-body">
+<h5>Pollo con arroz</h5>
+<span class="badge bg-warning">35g proteína</span>
+<a href="detalle-pollo.html" class="btn btn-dark mt-2">Ver receta</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 receta" data-nombre="tortilla" data-proteina="media">
+<div class="card shadow">
+<img src="images/tortilla.jpg" alt="Tortilla proteica con tomate y espinacas" class="card-img-top">
+<div class="card-body">
+<h5>Tortilla proteica</h5>
+<span class="badge bg-warning">25g proteína</span>
+<a href="detalle-tortilla.html" class="btn btn-dark mt-2">Ver receta</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 receta" data-nombre="batido" data-proteina="alta">
+<div class="card shadow">
+<img src="images/batido.jpg" alt="Batido proteico de plátano y leche" class="card-img-top">
+<div class="card-body">
+<h5>Batido proteico</h5>
+<span class="badge bg-warning">30g proteína</span>
+<a href="detalle-batido.html" class="btn btn-dark mt-2">Ver receta</a>
+</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer class="bg-dark text-white text-center p-5 mt-5">
+
+<h5 class="text-warning">FitRecipes</h5>
+
+<p>Recetas fitness, nutrición deportiva y consejos para mejorar tu rendimiento</p>
+
+<p style="color:#bbb;">© 2026 FitRecipes · Todos los derechos reservados</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

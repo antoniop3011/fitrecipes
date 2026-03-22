@@ -1,0 +1,165 @@
+.hero{
+background-image:linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("../images/hero.jpg");
+background-size:cover;
+background-position:center;
+height:500px;
+display:flex;
+align-items:center;
+}
+
+
+
+html{
+scroll-behavior:smooth;
+}
+
+
+
+.card img{
+height:220px;
+object-fit:cover;
+border-top-left-radius:12px;
+border-top-right-radius:12px;
+}
+
+
+
+.card{
+transition: all 0.3s ease;
+border:none;
+border-radius:12px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+
+
+.btn-warning{
+font-weight:600;
+padding:12px 25px;
+border-radius:30px;
+transition:all 0.3s ease;
+}
+
+.btn-warning:hover{
+background-color:#ffcc00;
+transform:scale(1.05);
+}
+
+
+
+section{
+padding-top:70px;
+padding-bottom:70px;
+}
+
+
+
+.bi{
+font-size:24px;
+margin-right:8px;
+}
+
+
+
+.table{
+border-radius:10px;
+overflow:hidden;
+}
+
+
+
+.form-control{
+border-radius:8px;
+}
+
+
+
+footer{
+background:linear-gradient(135deg,#1c1f24,#2a2f36);
+}
+
+.section-title{
+font-weight:700;
+margin-bottom:50px;
+position:relative;
+text-align:center;
+}
+
+.section-title::after{
+content:"";
+display:block;
+width:60px;
+height:4px;
+background:#ffc107;
+margin:10px auto 0;
+border-radius:2px;
+}
+
+section{
+scroll-margin-top:90px;
+}
+
+.buscador-section{
+margin-top:-10px; 
+padding-top:30px !important;
+padding-bottom:40px !important;
+position:relative;
+z-index:10;
+}
+
+.buscador-section .card{
+border-radius:16px;
+box-shadow:0 10px 25px rgba(0,0,0,0.12);
+max-width:900px;
+margin:auto;
+}
+
+.recetas-section{
+margin-top:-20px;
+}
+
+
+
+.plan-section{
+margin-top:20px;
+padding-top:10px !important;
+padding-bottom:10px !important;
+}
+
+.resultados-section{
+margin-top:-40px
+}
+
+.recetas-section{
+margin-top:30px;       
+padding-top:30px !important;
+}
+
+.consejos-section{
+margin-top:10px;       
+padding-top:30px !important;
+}
+
+.contacto-section{
+margin-top:10px;       
+padding-top:30px !important;
+}
+
+.valoracion-section{
+margin-top:-40px;
+padding-top:10px !important;
+}
+
+#mensajeEnviado{
+transition: opacity 0.5s ease;
+}
+
+.modal-body{
+color:#000;
+font-weight:500;
+font-size:16px;
+}
